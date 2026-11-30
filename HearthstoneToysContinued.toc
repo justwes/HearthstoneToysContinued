@@ -1,4 +1,4 @@
-## Interface: 120107
+## Interface: 120105, 120107
 ## Title: |cFF00a7ffHearthstone Toys Continued|r
 ## Author: Wes (fork), Gerlock (original)
 ## Notes: Independent fork of Gerlock's Hearthstone Toys 1.12.9. /hstc for options
